@@ -1,0 +1,65 @@
+[gd_scene load_steps=4 format=3 uid="uid://d1j11rerq4sfi"]
+
+[ext_resource type="Script" uid="uid://bhxn4mxeiw743" path="res://scenes/menu/main_menu.gd" id="1_bqqt6"]
+[ext_resource type="Texture2D" uid="uid://cpa83shtmxhkr" path="res://Blue.png" id="1_ekxnf"]
+[ext_resource type="Texture2D" uid="uid://ccyvk8iqpk1to" path="res://cooltext495776143878619.png" id="2_bqqt6"]
+
+[node name="MainMenu" type="Node"]
+script = ExtResource("1_bqqt6")
+
+[node name="TextureRect2" type="TextureRect" parent="."]
+texture_filter = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_ekxnf")
+stretch_mode = 1
+
+[node name="TextureRect" type="TextureRect" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -272.0
+offset_top = -106.0
+offset_right = 275.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bqqt6")
+
+[node name="Button level 1" type="Button" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -251.0
+offset_top = 21.0
+offset_right = -99.0
+offset_bottom = 80.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 30
+text = "level 1"
+
+[node name="Button level 2" type="Button" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 86.0
+offset_top = 18.0
+offset_right = 238.0
+offset_bottom = 77.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 30
+text = "level 2"
+
+[connection signal="pressed" from="Button level 1" to="." method="_on_button_level_1_pressed"]
+[connection signal="pressed" from="Button level 2" to="." method="_on_button_level_2_pressed"]

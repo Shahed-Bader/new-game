@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://coufkfrit3klc"]
+
+[ext_resource type="Script" uid="uid://bibafbvfbanhm" path="res://scenes/finsh.gd" id="1_kvgrs"]
+[ext_resource type="Texture2D" uid="uid://g5ixovaccd0a" path="res://End (Idle).png" id="1_mcgwk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b3ksk"]
+size = Vector2(106, 100)
+
+[node name="FINSH" type="Area2D"]
+script = ExtResource("1_kvgrs")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(41.5, 41.5)
+scale = Vector2(2.296875, 2.296875)
+texture = ExtResource("1_mcgwk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(43, 65)
+shape = SubResource("RectangleShape2D_b3ksk")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
